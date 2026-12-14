@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Ranila Liisone</title>
+    <meta
+      name="description"
+      content="Get in touch with Ranila Liisone in Bamenda, Cameroon for web development, UI/UX design, or freelance inquiries."
+    />
+    <link rel="icon" type="image/png" href="assets/images/logo-1-150x150.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a href="index.html">
+        <img
+          src="assets/images/ranuelLogo.png"
+          alt="Ranila Liisone Logo"
+          class="logo"
+        />
+      </a>
+
+      <button
+        id="mobileMenuBtn"
+        class="mobile-menu-btn"
+        aria-label="Toggle Menu"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="nav-button header-cta">Hire Me</a>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <h1>Contact</h1>
+        <div class="hr-line"></div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card contact-info-card">
+          <i class="fas fa-mobile-alt"></i>
+          <p class="main-text">+237 676 486 578</p>
+          <p>Monday – Friday from 7am – 5pm</p>
+        </div>
+
+        <div class="card contact-info-card">
+          <i class="fas fa-home"></i>
+          <p class="main-text">Cameroon, Bamenda</p>
+          <p>Mile 3 Nkwen</p>
+        </div>
+
+        <div class="card contact-info-card">
+          <i class="fas fa-envelope"></i>
+          <p class="main-text">ranillaliisoni@gmail.com</p>
+          <p>Contact me anytime!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get In Touch Form -->
+    <section class="section">
+      <div class="contact-form-wrapper">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <div class="hr-line"></div>
+        </div>
+
+        <!-- Notice id="contactForm" and name="..." attributes on every input -->
+        <form id="contactForm" class="contact-form">
+          <!-- Hidden spam protection field supported by Web3Forms -->
+          <input type="checkbox" name="botcheck" style="display: none" />
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter your name"
+            required
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+          <textarea
+            name="message"
+            placeholder="Enter your message"
+            rows="5"
+            maxlength="1000"
+            required
+          ></textarea>
+
+          <button type="submit" class="button">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-socials">
+          <a href="https://facebook.com" target="_blank" rel="noopener"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="https://dribbble.com" target="_blank" rel="noopener"
+            ><i class="fa-solid fa-basketball"></i
+          ></a>
+          <a href="https://behance.net" target="_blank" rel="noopener"
+            ><i class="fa-brands fa-behance"></i
+          ></a>
+        </div>
+        <img
+          src="assets/images/logo-1-150x150.png"
+          alt="Ranila Logo"
+          class="footer-logo"
+        />
+        <a href="mailto:ranillaliisoni@gmail.com" class="footer-email"
+          >ranillaliisoni@gmail.com</a
+        >
+      </div>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">
+        Copyright © <span id="currentYear">2026</span> Ranila Liisone. All
+        Rights Reserved.
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
+  </body>
+</html>
