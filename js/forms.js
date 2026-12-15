@@ -5,7 +5,7 @@
  */
 
 // 1. Store Ranila's Web3Forms Access Key in one place so you don't repeat it in HTML
-const WEB3FORMS_ACCESS_KEY = "c515d771-a091-4609-9f23-191516b52a72";
+const WEB3FORMS_ACCESS_KEY = "ae3af343-2403-41bd-a25a-f85a13decce5";
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit"; //
 
 // Wait until the entire HTML page has finished loading before attaching form listeners
